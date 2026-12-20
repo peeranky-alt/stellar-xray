@@ -1,0 +1,1 @@
+{"description":"Pay-per-check due-diligence agent on Stellar testnet: x402-style payment gate + contract/token risk checks with receipts","engines":{"node":">=20"},"license":"MIT","name":"stellar-xray","scripts":{"demo":"node src/demo.js","start":"node src/server.js","test":"node --test"},"type":"module","version":"0.1.0"}
